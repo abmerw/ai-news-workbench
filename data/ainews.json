@@ -1,8 +1,30 @@
 {
- "batch": "2026-12-06 01:04",
+ "batch": "2026-12-06 07:07",
  "count": 59,
  "source": "github-actions",
  "items": [
+  {
+   "title": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/037/562.htm",
+   "category": "研究论文",
+   "pubDate": "2026-12-05",
+   "importance": 4,
+   "note": "IT之家 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时， 分别发现一些用于保护互联网安全的加密算法中存在漏洞 。",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发"
+    },
+    {
+     "h": "关键细节",
+     "t": "声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时， 分别发现一些用于保"
+    }
+   ],
+   "metric": ""
+  },
   {
    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
    "source": "量子位",
@@ -278,6 +300,28 @@
     }
    ],
    "metric": "1000 亿"
+  },
+  {
+   "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/037/528.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-05",
+   "importance": 3,
+   "note": "IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在多个编程领域已经超过自己。 当地时间 11 月 30 日，他在个人博客发表了题为《AI is smarter than me now》（AI 现在比我更聪明了）的文章，",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 g"
+    },
+    {
+     "h": "关键细节",
+     "t": "当地时间 11 月 30 日，他在个人博客发表了题为《AI is smarter than me now》（AI 现在比"
+    }
+   ],
+   "metric": ""
   },
   {
    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -743,54 +787,6 @@
    "kind": "news",
    "scene": "",
    "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "谷歌 Antigravity 上线终端、Git 集成等功能，新增 80 多个插件",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/037/434.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-05",
-   "importance": 3,
-   "note": "IT之家 12 月 5 日消息，Google Antigravity 今日宣布推出一批新功能，进一步缩小本地智能体与云端智能体之间的使用体验差距。 此次更新涉及终端、源代码管理与 Git 集成、环境初始化脚本、80 多个新插件、自定义凭证、内置浏览器、自定义技能上传、定时自动化以及 /swarm 多智能体协作等功能。 ",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 5 日消息，Google Antigravity 今日宣布推出一批新功能，进一步缩小本地智能体与云端"
-    },
-    {
-     "h": "关键细节",
-     "t": "此次更新涉及终端、源代码管理与 Git 集成、环境初始化脚本、80 多个新插件、自定义凭证、内置浏览器、自定义技能上传、"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "微软 Win11 预览新功能：USB4 串连多台 PC，组团本地跑 AI",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/037/420.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-05",
-   "importance": 3,
-   "note": "IT之家 12 月 5 日消息，微软今天（12 月 5 日）面向 Experimental（未来平台）通道，推送 Windows 11 Build 29716.1001 预览版更新， 新增“基于 USB4 的 RDMA”功能。 按照微软的说法，用户只需用 USB4 线缆连接两台或多台支持 USB4 的 Windows ",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 5 日消息，微软今天（12 月 5 日）面向 Experimental（未来平台）通道，推送 Win"
-    },
-    {
-     "h": "关键细节",
-     "t": "1001 预览版更新， 新增“基于 USB4 的 RDMA”功能。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "按照微软的说法，用户只需用 USB4 线缆连接两台或多台支持 USB4 的 Windows"
-    }
-   ],
    "metric": ""
   },
   {
