@@ -1,8 +1,134 @@
 {
- "batch": "2026-12-13 10:44",
+ "batch": "2026-12-14 01:25",
  "count": 60,
  "source": "github-actions",
  "items": [
+  {
+   "title": "2026年度AI十大趋势发布｜量子位智库",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/516918.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 4,
+   "note": "如何组织智能成为关键命题",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/516739.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 4,
+   "note": "奥特曼：OpenAI彻底回来了",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "24小时"
+  },
+  {
+   "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 4,
+   "note": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。"
+    },
+    {
+     "h": "关键细节",
+     "t": "数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34."
+    },
+    {
+     "h": "意味着什么",
+     "t": "1%，销售额份额达到35."
+    }
+   ],
+   "metric": "34.1%"
+  },
+  {
+   "title": "追觅扫地机欧洲市场双第一，筑牢增长基本盘",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 4,
+   "note": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。当地消费者对产品性能、",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。"
+    },
+    {
+     "h": "关键细节",
+     "t": "数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34."
+    },
+    {
+     "h": "意味着什么",
+     "t": "1%，销售额份额达到35."
+    }
+   ],
+   "metric": "34.1%"
+  },
+  {
+   "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/262.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 4,
+   "note": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容。 他表示，今年，这场推广始于 HomeView 中枢，这是即将成为一系列 AI 设备中的第一个。明年将带来一些更具雄心的产品： 苹果首款智能眼镜将与 Meta、谷歌等品牌的设备竞",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027"
+    },
+    {
+     "h": "关键细节",
+     "t": "他表示，今年，这场推广始于 HomeView 中枢，这是即将成为一系列 AI 设备中的第一个。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "明年将带来一些更具雄心的产品： 苹果首款智能眼镜将与 Meta、谷歌等品牌的设备竞"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/190.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-13",
+   "importance": 4,
+   "note": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。 IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型"
+    },
+    {
+     "h": "关键细节",
+     "t": "IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常"
+    }
+   ],
+   "metric": ""
+  },
   {
    "title": "Edge AI Daily 早报（12月13日）",
    "source": "钛媒体",
@@ -115,6 +241,241 @@
    "scene": "工作流编排",
    "flow": [],
    "metric": ""
+  },
+  {
+   "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/516805.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "量子计算将以“双指数规律”增长",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/516849.html",
+   "category": "大模型",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "3倍"
+  },
+  {
+   "title": "OpenAI证明π与e代数独立，只用21页",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/516837.html",
+   "category": "大模型",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/516815.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "“AI时代的奈飞正在冉冉升起”",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/516751.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "数学家已验证",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8238721.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "GPT-6.3 Astra实测对账：能力达标，成本优势突出",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "Meta不再执着造一个“万物原点”？",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8238644.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "硬件只是AI得以栖身的交互载体",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8238444.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "单次任务最长可设置24小时的执行时间。",
+   "kind": "case",
+   "scene": "办公提效",
+   "flow": [],
+   "metric": "24小时"
+  },
+  {
+   "title": "微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/245.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "IT之家 12 月 13 日消息，据 Windows Latest 今日报道，微软 Outlook 与 Copilot 应用内 AI 信息流的产品负责人尼古拉斯・布斯塔曼特（Nicolas Bustamante）12 月 12 日在 X 上写道“ RIP React（2013-2026） ”，断言明年起智能体会改写人类",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/225.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "IT之家 12 月 13 日消息，据睿见 Economy 消息，第二十四届《中国企业家》影响力企业家年会于 12 月 11 日-13 日在北京举行，金山办公 CEO 章庆元出席并演讲。 IT之家从原报道获悉，章庆元表示，AI 其实已经发展了很多年，很多用户和企业也都开始在内部投入、使用 AI 产品。但他发现一个问题：员",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 13 日消息，据睿见 Economy 消息，第二十四届《中国企业家》影响力企业家年会于 12 月 1"
+    },
+    {
+     "h": "关键细节",
+     "t": "IT之家从原报道获悉，章庆元表示，AI 其实已经发展了很多年，很多用户和企业也都开始在内部投入、使用 AI 产品。"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/194.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解决方案，旨在“重新定义未来移动出行体验”。 IT之家从官方新闻稿获悉，这款机器人",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 202"
+    },
+    {
+     "h": "关键细节",
+     "t": "IT之家从官方新闻稿获悉，这款机器人"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/188.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。 鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型 ，即日起，M ",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4"
+    },
+    {
+     "h": "关键细节",
+     "t": "官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "但是太多的选择又会造成效果的割裂。"
+    }
+   ],
+   "metric": "77%"
+  },
+  {
+   "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/182.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。 崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出"
+    },
+    {
+     "h": "关键细节",
+     "t": "崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/041/175.htm",
+   "category": "融资并购",
+   "pubDate": "2026-12-13",
+   "importance": 3,
+   "note": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元 （IT之家注：现汇率约合 15.08 亿元人民币） ，以获取该公司的股权。 据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Reb"
+    },
+    {
+     "h": "关键细节",
+     "t": "08 亿元人民币） ，以获取该公司的股权。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资"
+    }
+   ],
+   "metric": "3000 亿"
   },
   {
    "title": "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护",
@@ -488,371 +849,6 @@
    "metric": ""
   },
   {
-   "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/516713.html",
-   "category": "大模型",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "机器人必须及时应对变化",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/516705.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/516677.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "把自家生态整闭环了…",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。 今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？ 一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "过去半年，AI办公赛道持续升温。"
-    },
-    {
-     "h": "关键细节",
-     "t": "雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。"
-    },
-    {
-     "h": "关键细节",
-     "t": "越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。"
-    }
-   ],
-   "metric": "60分钟"
-  },
-  {
-   "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/041/070.htm",
-   "category": "研究论文",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了。在一项旨在探究此类干扰能否延缓 AI 驱动的网络攻击的实验中，这些智能体在玩游戏上耗费了大量的时间和资源。 这项测试由网络安全威胁欺骗公司 Tracebit 设计。研究人员使用了模仿《俄罗斯方块》、《太空侵略者》、《打",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了。"
-    },
-    {
-     "h": "关键细节",
-     "t": "在一项旨在探究此类干扰能否延缓 AI 驱动的网络攻击的实验中，这些智能体在玩游戏上耗费了大量的时间和资源。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "这项测试由网络安全威胁欺骗公司 Tracebit 设计。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/041/045.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。 报道称，一名拥有 5 年工作经验的三星工程师于 11 月跳槽特斯拉，获得 20 万美元 （IT之家注：现汇率约合 133.8 万",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资"
-    },
-    {
-     "h": "关键细节",
-     "t": "报道称，一名拥有 5 年工作经验的三星工程师于 11 月跳槽特斯拉，获得 20 万美元 （IT之家注：现汇率约合 133"
-    }
-   ],
-   "metric": "20 万"
-  },
-  {
-   "title": "海康威视：终止分拆控股子公司海康机器人上市",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/041/035.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案， 同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件 。 公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。 IT之家注意到， 海康威视筹划海康机器人分拆",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案， 同意终止分拆所属控股"
-    },
-    {
-     "h": "关键细节",
-     "t": "公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "IT之家注意到， 海康威视筹划海康机器人分拆"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。"
-    },
-    {
-     "h": "关键细节",
-     "t": "越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。"
-    }
-   ],
-   "metric": "60分钟"
-  },
-  {
-   "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8238236.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "量子计算机还没来，AI先动手了。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "2026年，打工人给AI烧了多少钱？",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8238085.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "AI付费正在从个人消费变成生产成本。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "想不起扔在哪的机械硬盘，还有大批人在狂买",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8238141.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。2027年需求能否延续，要看长期留存数据和云厂商订单；换更大硬盘还须兼顾读写性能、系统验证与供货节奏。",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。"
-    },
-    {
-     "h": "关键细节",
-     "t": "2027年需求能否延续，要看长期留存数据和云厂商订单；换更大硬盘还须兼顾读写性能、系统验证与供货节奏。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8238012.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "派出子Agent骗过自己，GPT-6."
-    },
-    {
-     "h": "关键细节",
-     "t": "3渲染出的视频已经分不清真假了。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "百度，成了BAT里最后一个给老板送礼的",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8237990.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "AI还没赚明白？先给老板意思一下。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8238044.html",
-   "category": "政策监管",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "具身机器人的人才战：大脑在升值，算法年薪高达300万元",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8236799.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "大脑决定差异化，但差异化的价值兑现载体，在可预见的未来仍然是整机和核心硬件。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": "300万"
-  },
-  {
-   "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/040/991.htm",
-   "category": "大模型",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": "4 倍"
-  },
-  {
-   "title": "丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/040/973.htm",
-   "category": "研究论文",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "IT之家 12 月 12 日消息，据《财经》杂志，12 月 11 日，菲尔兹奖得主、清华大学讲席教授丘成桐在特别主旨演讲中指出：“科学界对 AI 有很多不同看法。 我主张 AI 仍然是个工具 ，我们做研究，是为了揭开大自然的奥秘。既然目标是求真， 凡能帮助我们更快接近真理的工具，都该在合理的范围内使用 。” 目前，AI",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 12 日消息，据《财经》杂志，12 月 11 日，菲尔兹奖得主、清华大学讲席教授丘成桐在特别主旨演讲"
-    },
-    {
-     "h": "关键细节",
-     "t": "我主张 AI 仍然是个工具 ，我们做研究，是为了揭开大自然的奥秘。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "既然目标是求真， 凡能帮助我们更快接近真理的工具，都该在合理的范围内使用 。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/040/972.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-12",
-   "importance": 3,
-   "note": "IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。 索蒂奥表示，用户可以通过“我需要在两分钟内拿到答案或“这件事不急，你可以花 20 分钟处理，我更看重最终质量”等指令， 调整",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiau"
-    },
-    {
-     "h": "关键细节",
-     "t": "3 Astra 能够较好地响应用户提出的时间限制。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "索蒂奥表示，用户可以通过“我需要在两分钟内拿到答案或“这件事不急，你可以花 20 分钟处理，我更看重最终质量”等指令， "
-    }
-   ],
-   "metric": "20 分钟"
-  },
-  {
    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
    "source": "量子位",
    "url": "https://www.qbitai.com/2026/12/516549.html",
@@ -977,19 +973,6 @@
    "pubDate": "2026-12-04",
    "importance": 3,
    "note": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-   "kind": "case",
-   "scene": "办公提效",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/514914.html",
-   "category": "大模型",
-   "pubDate": "2026-12-04",
-   "importance": 3,
-   "note": "许华哲创业最新交卷",
    "kind": "case",
    "scene": "办公提效",
    "flow": [],
