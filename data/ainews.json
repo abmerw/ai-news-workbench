@@ -1,8 +1,73 @@
 {
- "batch": "2026-12-18 00:27",
+ "batch": "2026-12-18 05:07",
  "count": 60,
  "source": "github-actions",
  "items": [
+  {
+   "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517829.html",
+   "category": "大模型",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "跨本体跨任务零样本泛化",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517821.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "24小时AI自主科研系统，完全开源",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "24小时"
+  },
+  {
+   "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517805.html",
+   "category": "融资并购",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "国产算力生态迎来新变量",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "AIROB消费级四足机器人Brio首次公开亮相",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517780.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517693.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
   {
    "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
    "source": "雷锋网",
@@ -473,6 +538,67 @@
    "metric": "170 亿"
   },
   {
+   "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517786.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517765.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517687.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "2.5 亿"
+  },
+  {
+   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。 3",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之"
+    },
+    {
+     "h": "关键细节",
+     "t": "作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同"
+    }
+   ],
+   "metric": "80%"
+  },
+  {
    "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
    "source": "雷锋网",
    "url": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
@@ -783,162 +909,6 @@
      "t": "根据其公布的研究结果，研究人员检查了 814 份固件文件，发现 12 组不同的 HDCP 接收端身份及对应私钥，涉及 3"
     }
    ],
-   "metric": ""
-  },
-  {
-   "title": "明年或超 5000 万新手机用上“二手芯”，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/715.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "IT之家 12 月 17 日消息，据 21 世纪经济报道，新手机未拆封，内部存储芯片却可能已在旧手机上使用过。 随着 AI 数据中心建设加速，HBM、DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供应趋紧、价格上行。为控制物料成本、缓解供应风险， 部分手机厂商开始把从废旧主板拆下的回收",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 17 日消息，据 21 世纪经济报道，新手机未拆封，内部存储芯片却可能已在旧手机上使用过。"
-    },
-    {
-     "h": "关键细节",
-     "t": "随着 AI 数据中心建设加速，HBM、DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供"
-    },
-    {
-     "h": "意味着什么",
-     "t": "为控制物料成本、缓解供应风险， 部分手机厂商开始把从废旧主板拆下的回收"
-    }
-   ],
-   "metric": "5000 万"
-  },
-  {
-   "title": "碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "《全民AI深挖计划188集》 承接第20篇《证据分级框架：文明级认知审计元方法论》 全域跨篇联动：第17篇铜-硅共晶体系、第19篇盐水阿秒干涉、第12篇心智涌现勘伪、第14篇生物-电子混合六阶审计、跨尺度生命动力学、AI算力深挖体系、具身智能、道统文稿生产规范、公域传播风控、文明分布式备份、人机冲突边界、集体认知共同体",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
-   "category": "政策监管",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "算法公平可以被转化为数学条件，却无法被压缩成一个通用指标。不同公平标准各有取舍，模型评估最终仍要回到具体任务、现实环境和受到影响的人。 作者丨 张岂萍 编辑丨张 驰 十年前，一个今天看来理所当然的问题，在机器学习圈却几乎是个无人关心的话题：算法会不会歧视人。 它当时甚至不在 NeurIPS 的征稿范围内，不少研究者认为",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "算法公平可以被转化为数学条件，却无法被压缩成一个通用指标。"
-    },
-    {
-     "h": "关键细节",
-     "t": "不同公平标准各有取舍，模型评估最终仍要回到具体任务、现实环境和受到影响的人。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "作者丨 张岂萍 编辑丨张 驰 十年前，一个今天看来理所当然的问题，在机器学习圈却几乎是个无人关心的话题：算法会不会歧视人"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
-   "category": "研究论文",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation mode",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "顶会论文收官之夜交流会报名中，欢迎扫码报名。"
-    },
-    {
-     "h": "关键细节",
-     "t": "实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "从Token消耗到算力回报，全球金融业的平安样本",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8242567.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "对于全球金融业而言，平安样本的意义或许并不只是用约2倍的算力增长支撑20倍的Token输出，而是当智能成为新的生产要素，一家大型金融集团如何生产智能、配置智能，并最终经营智能。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": "2倍"
-  },
-  {
-   "title": "AI黑客不怕防火墙，但是怕俄罗斯方块",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8243660.html",
-   "category": "研究论文",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "研究团队给AI设了个陷阱，它真跑进去打了两个小时游戏",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "我们教会了AI说话，但AI正在抛弃人类语言",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8244291.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "未来，人类与机器之间，或许又将形成一道新的语言壁垒。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "从赛马到攥拳：大厂AI组织一年大换位",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8239706.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "权限重新划分，责任主体更集中。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "OpenAI做出了苹果想要的Siri",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8244228.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-17",
-   "importance": 3,
-   "note": "打败苹果的，一定不是另一个苹果",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
    "metric": ""
   },
   {
