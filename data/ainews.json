@@ -1,8 +1,378 @@
 {
- "batch": "2026-12-17 05:39",
+ "batch": "2026-12-17 10:14",
  "count": 60,
  "source": "github-actions",
  "items": [
+  {
+   "title": "Edge AI Daily 早报（12月17日）",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8243938.html",
+   "category": "融资并购",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "谷歌发布Gemini Titanium网络安全模型，收紧Workspace代理接入并允许K-12关闭AI；四州检察长起诉OpenAI等，要求高风险AI训练发布前独立验证。英伟达遭出口管制传票与全链追踪，Anthropic约170亿美元购芯融资待验，股价49个交易日回撤50%。Meta Muse登陆眼镜与Windows，",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "谷歌发布Gemini Titanium网络安全模型，收紧Workspace代理接入并允许K-12关闭AI；四州检察长起诉"
+    },
+    {
+     "h": "关键细节",
+     "t": "英伟达遭出口管制传票与全链追踪，Anthropic约170亿美元购芯融资待验，股价49个交易日回撤50%。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "Meta Muse登陆眼镜与Windows，"
+    }
+   ],
+   "metric": "170亿"
+  },
+  {
+   "title": "【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8243787.html",
+   "category": "政策监管",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "百度回应文心智能体平台将停运；爱奇艺拟实施1拆20 ADS反向拆分；中兴通讯拟向长鑫香港发行1.48亿股新H股用于算力研发；苹果国行iPhone支持地震预警；Optimus被曝明年上岗清洁Cybercab；存储芯片价格2028年或迎拐点，DRAM价格预计涨超300%；充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读。",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "百度回应文心智能体平台将停运；爱奇艺拟实施1拆20 ADS反向拆分；中兴通讯拟向长鑫香港发行1."
+    },
+    {
+     "h": "关键细节",
+     "t": "48亿股新H股用于算力研发；苹果国行iPhone支持地震预警；Optimus被曝明年上岗清洁Cybercab；存储芯片价"
+    }
+   ],
+   "metric": "1元"
+  },
+  {
+   "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/225.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "Skydive：计算机操控被我解决了！ 一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿， OpenAI 发布全新电脑操作 Agent Skydive 刚爆火不到 24 小之际，复制忍者们就火速到达现场了： 有老哥直接用 Skydive",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "Skydive：计算机操控被我解决了！"
+    },
+    {
+     "h": "关键细节",
+     "t": "一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "就在昨儿， OpenAI 发布全新电脑操作 Agent Skydive 刚爆火不到 24 小之际，复制忍者们就火速到达现"
+    }
+   ],
+   "metric": "30 分钟"
+  },
+  {
+   "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/221.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，根据微博多名网友反馈，在体验使用 OpenAI 的电脑交互功能 Skydive 过程中，发现和微信存在兼容性问题， 会导致微信强制退出账号。 Skydive 是 OpenAI 于 2026 年 12 月 14 日发布的 Mac 版 ChatGPT 新交互界面，通过语音或文字指令让 AI",
+   "kind": "case",
+   "scene": "办公提效",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/216.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "好家伙，原版还没露面， 民间已经搞出俩版 JEPA 了？？ 前几天， 浙大博士 孙俊涵 （Junhan Sun）在 X 上的一句豪言 ，引爆了全球 AI 社区： 我已经彻底解决了 JEPA。一个全新的时代 —— 多模态时代即将到来。我会把它开源。 一鸣惊人，甚至连 JEPA 提出者 Yann LeCun 本尊都一线围观",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "好家伙，原版还没露面， 民间已经搞出俩版 JEPA 了？"
+    },
+    {
+     "h": "关键细节",
+     "t": "前几天， 浙大博士 孙俊涵 （Junhan Sun）在 X 上的一句豪言 ，引爆了全球 AI 社区： 我已经彻底解决了 "
+    },
+    {
+     "h": "意味着什么",
+     "t": "一个全新的时代 —— 多模态时代即将到来。"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》游戏",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/215.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，@ValsAI 于 12 月 15 日在 X 平台发布推文，称在《我的世界》游戏直播测试中， OpenAI 的实时电脑操控系统 Skydive 存在“作弊”通关行为。 本次直播测试目标通关游戏，希望超越由 GPT-6 Astra 保持的成绩。Astra 此前的表现远超其他模型，它建成了",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，@ValsAI 于 12 月 15 日在 X 平台发布推文，称在《我的世界》游戏直播测"
+    },
+    {
+     "h": "关键细节",
+     "t": "本次直播测试目标通关游戏，希望超越由 GPT-6 Astra 保持的成绩。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "Astra 此前的表现远超其他模型，它建成了"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/212.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，科技媒体 NeoWin 昨日（12 月 16 日）发布博文，在 OpenAI 发布 Skydive 不到 48 小时 ， 开发者 @WalidBou07 成功借助 Skydive 逆向自身，并在 30 分钟内做出了免费开源的 macOS 替代方案 Freefall。 Skydive 是",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "48 小时"
+  },
+  {
+   "title": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/211.htm",
+   "category": "融资并购",
+   "pubDate": "2026-12-17",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，据路透社报道，一位知情人士当地时间周三透露，Anthropic 正在洽谈筹集约 170 亿美元 （IT之家注：现汇率约合 1,141.02 亿元人民币） 的资金，用于从英伟达（Nvidia）购买芯片。这笔交易是英伟达 5,000 亿美元 （现汇率约合 3.36 万亿元人民币） 融资平台",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，据路透社报道，一位知情人士当地时间周三透露，Anthropic 正在洽谈筹集约 170"
+    },
+    {
+     "h": "关键细节",
+     "t": "02 亿元人民币） 的资金，用于从英伟达（Nvidia）购买芯片。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "这笔交易是英伟达 5,000 亿美元 （现汇率约合 3."
+    }
+   ],
+   "metric": "170 亿"
+  },
+  {
+   "title": "印度公布军用人形机器人",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/220.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "IT之家 12 月 17 日消息，据印度《经济时报》当地时间 12 月 16 日报道，在印度“胜利日”庆祝前夕，陆军参谋长 Dhiraj Seth（迪拉杰 · 塞思）将军的官邸内展出了一批武装机器人及先进军事技术。 总部位于印度班加罗尔的初创公司“通用自主”所研发的 人形机器人“塔拉”亮相 ，现场同时展出的还有机器骡、",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，据印度《经济时报》当地时间 12 月 16 日报道，在印度“胜利日”庆祝前夕，陆军参谋"
+    },
+    {
+     "h": "关键细节",
+     "t": "总部位于印度班加罗尔的初创公司“通用自主”所研发的 人形机器人“塔拉”亮相 ，现场同时展出的还有机器骡、"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/217.htm",
+   "category": "政策监管",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "IT之家 12 月 17 日消息，Anthropic PBC 正与 Arm Holdings Plc 合作开发一项软件标准，该标准旨在让 Claude 等人工智能工具更好地与机器人、科研、制造及其他硬件协同工作，从而使其技术能够跨行业控制各类设备。 IT之家注意到，两家公司于当地时间周三宣布，它们一直在联合开发 MHS",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，Anthropic PBC 正与 Arm Holdings Plc 合作开发一项软件标"
+    },
+    {
+     "h": "关键细节",
+     "t": "IT之家注意到，两家公司于当地时间周三宣布，它们一直在联合开发 MHS"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/208.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "IT之家 12 月 17 日消息，三星电子今天宣布，在当地时间 2027 年 1 月 5 日开幕的 CES 2027 展览会中，新款系列厨电即将正式亮相。三星希望减少用户在清点食材、照看火候上花费的精力，让日常备餐更轻松。 其中，新款 Bespoke AI 法式多门冰箱 可通过内置摄像头自动更新食材清单 ，用户无需手动",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，三星电子今天宣布，在当地时间 2027 年 1 月 5 日开幕的 CES 2027 展"
+    },
+    {
+     "h": "关键细节",
+     "t": "三星希望减少用户在清点食材、照看火候上花费的精力，让日常备餐更轻松。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "其中，新款 Bespoke AI 法式多门冰箱 可通过内置摄像头自动更新食材清单 ，用户无需手动"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/207.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-17",
+   "importance": 3,
+   "note": "IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。 OpenAI 应用平台负责人格伦 · 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排名",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。"
+    },
+    {
+     "h": "关键细节",
+     "t": "这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "OpenAI 应用平台负责人格伦 · 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/194.htm",
+   "category": "融资并购",
+   "pubDate": "2026-12-16",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在 2 月下旬提交 IPO 文件，以便为春季上市做好准备。 不过，知情人士消息还称，这家 ChatGPT 开发商的管理层仍在评估多个时间表和方案，且随着宏观经济环境和股市情绪的变化，任何时间表都可能迅速",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在"
+    },
+    {
+     "h": "关键细节",
+     "t": "不过，知情人士消息还称，这家 ChatGPT 开发商的管理层仍在评估多个时间表和方案，且随着宏观经济环境和股市情绪的变化"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "谷歌接受 10 亿美元 FTC 重罚，面向中小学生的搜索服务将不再强制绑定 AI",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/192.htm",
+   "category": "融资并购",
+   "pubDate": "2026-12-16",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳 10 亿美元 （IT之家注：现汇率约合 67.07 亿元人民币） 罚款，并允许家长和学校 自行选择停用 AI 工具 。 当地时间 16 日，美国 FTC 向加州联邦法院提交诉状，指控谷歌去年推出 AI 工具前未履行向家",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳 10 亿美元 （I"
+    },
+    {
+     "h": "关键细节",
+     "t": "07 亿元人民币） 罚款，并允许家长和学校 自行选择停用 AI 工具 。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "当地时间 16 日，美国 FTC 向加州联邦法院提交诉状，指控谷歌去年推出 AI 工具前未履行向家"
+    }
+   ],
+   "metric": "10 亿"
+  },
+  {
+   "title": "Meta 发布 Muse Video 2 和 Muse Image 2 模型，支持生成最长 30 秒音画同步视频",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/188.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-16",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，Meta 已经把 Muse Video 2 和 Muse Image 2 模型上架到了自家的 API 平台，这意味着开发者现在可以直接调用公司最新的图像和视频生成器了。 这两个模型已于当地时间 2026 年 12 月 16 日通过 Meta Model API 正式开放。这次最大的升级",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，Meta 已经把 Muse Video 2 和 Muse Image 2 模型上架到了"
+    },
+    {
+     "h": "关键细节",
+     "t": "这两个模型已于当地时间 2026 年 12 月 16 日通过 Meta Model API 正式开放。"
+    }
+   ],
+   "metric": "30 秒"
+  },
+  {
+   "title": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/043/187.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-16",
+   "importance": 4,
+   "note": "IT之家 12 月 17 日消息，在当地时间 12 月 2 日发布 Gemini 4 Live 之后，谷歌正用一款名为 Gemini Live 1 的新音频模型将其取代。此外，谷歌今天还推出了 Gemini Live Duplex 1，这是其“首款能够同时看、听、说的全双工模型”。 据IT之家了解，Gemini Liv",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 17 日消息，在当地时间 12 月 2 日发布 Gemini 4 Live 之后，谷歌正用一款名为 "
+    },
+    {
+     "h": "关键细节",
+     "t": "此外，谷歌今天还推出了 Gemini Live Duplex 1，这是其“首款能够同时看、听、说的全双工模型”。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "据IT之家了解，Gemini Liv"
+    }
+   ],
+   "metric": ""
+  },
   {
    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
    "source": "量子位",
@@ -583,272 +953,6 @@
    "metric": ""
   },
   {
-   "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/517538.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/517519.html",
-   "category": "工具开源",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "怎么开的？没准你也能自己搓一个",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/517511.html",
-   "category": "大模型",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "“每瓦吞吐量就是收入。”",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/517503.html",
-   "category": "大模型",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "重塑算力分配",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "AI正在重塑软件行业，深圳这场论坛讨论了什么？",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。 近年来，Agent逐渐成为AI产业的重要发展方向，也为软件行业带来了新的变化和机遇。AI与软件的融合，正从单点工具应用延伸至企业基础设施、软件研发流程和业务协作方式的系统性变革 企业如何建设和管理AI算力资源？软件公司该如何调整组织与生产方式？",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。"
-    },
-    {
-     "h": "关键细节",
-     "t": "近年来，Agent逐渐成为AI产业的重要发展方向，也为软件行业带来了新的变化和机遇。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "AI与软件的融合，正从单点工具应用延伸至企业基础设施、软件研发流程和业务协作方式的系统性变革 企业如何建设和管理AI算力"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "张忠谋谈 AI：不是泡沫，但要控制",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8242853.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "“全球化已死”，如今几乎没有人再否认。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "四个月干到行业第一，豆包工作没有什么魔法",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8243539.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "没有什么一夜改写行业的奇迹，不过是别人还在PPT里画Agent的终局，豆包工作先弯下腰，替打工人和老板把眼前最烦人的活干了。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/166.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "IT之家 12 月 16 日消息，据科技媒体 Android Authority 报道，谷歌有望在 Android 18 系统中，向第三方 AI 助手开放更多系统级权限， 让 OpenAI、Anthropic 等竞争对手也能用上 Gemini 目前独享的一些特性 。 该媒体在分析 Android 18 Beta 1 系",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 16 日消息，据科技媒体 Android Authority 报道，谷歌有望在 Android 18"
-    },
-    {
-     "h": "关键细节",
-     "t": "该媒体在分析 Android 18 Beta 1 系"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "Adobe 推出“一键关闭生成式 AI”功能，支持 Lightroom、Photoshop",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/160.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "IT之家 12 月 16 日消息，Adobe 今天宣布向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，允许用户一键关闭应用内的所有生成式 AI 功能。本月初， 《纽约时报》曾要求旗下自由摄影师避免使用新版 Photoshop 2027 ，担忧部分 AI 功能影响新闻照片真实性",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 16 日消息，Adobe 今天宣布向 Lightroom、Photoshop 等 Creative "
-    },
-    {
-     "h": "关键细节",
-     "t": "本月初， 《纽约时报》曾要求旗下自由摄影师避免使用新版 Photoshop 2027 ，担忧部分 AI 功能影响新闻照片"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划收费 4.99 美元 / 月",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/144.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "IT之家 12 月 16 日消息，据消息人士 Cipher Project 昨日透露，三星已在最新的 One UI 9.5 系统中删除了 Galaxy AI Premium 订阅服务， 其服务器上的相关信息也已不见踪影 。 据悉，三星还取消了免费用户仅可三次使用照片转视频限制。系统设置的 AI 用量追踪功能也已经关闭，",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 16 日消息，据消息人士 Cipher Project 昨日透露，三星已在最新的 One UI 9."
-    },
-    {
-     "h": "关键细节",
-     "t": "5 系统中删除了 Galaxy AI Premium 订阅服务， 其服务器上的相关信息也已不见踪影 。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "据悉，三星还取消了免费用户仅可三次使用照片转视频限制。"
-    }
-   ],
-   "metric": "4.99 美元"
-  },
-  {
-   "title": "光听也能识字：李楠曝 GPT-6.3 Astra 可通过键盘打字音来猜测输入内容，直呼“太可怕了”",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/143.htm",
-   "category": "大模型",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "IT之家 12 月 16 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏、建模， 甚至可通过分析声音或动作轨迹判断用户写的字 、 20 分钟还原碎纸文件 。 而据 Angry Miao 创始人、前魅族科技 CMO 李楠分享， GPT-6.3",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 16 日消息，OpenAI 最强 AI 模型 GPT-6."
-    },
-    {
-     "h": "关键细节",
-     "t": "3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏、建模， 甚至可通过分析声音或动作轨迹判断用户"
-    },
-    {
-     "h": "意味着什么",
-     "t": "而据 Angry Miao 创始人、前魅族科技 CMO 李楠分享， GPT-6."
-    }
-   ],
-   "metric": "20 分钟"
-  },
-  {
-   "title": "中兴通讯：拟向长鑫存储香港发行 1.48 亿股新 H 股，募资约 26.44 亿港元、用于算力产品研发投入",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/141.htm",
-   "category": "融资并购",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "IT之家 12 月 16 日消息，中兴通讯今日公告，2026 年 12 月 16 日，公司与认购方长鑫存储技术 (香港) 有限公司（认购方）订立认购协议，有条件同意向认购方配发及发行合共 147,944,377 股新 H 股，认购方有条件同意以现金按每股 17.87 港元认购， 认购款约为 26.44 亿港元 （IT之",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 16 日消息，中兴通讯今日公告，2026 年 12 月 16 日，公司与认购方长鑫存储技术 (香港)"
-    },
-    {
-     "h": "关键细节",
-     "t": "87 港元认购， 认购款约为 26."
-    }
-   ],
-   "metric": "1.48 亿"
-  },
-  {
-   "title": "六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/138.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "IT之家 12 月 16 日消息，六联智能 (SIXUNITED) 今日介绍了其高性能混合 AI 工作站方案 Halo Edge 10L。该系统采用异构设计，整合大内存 AMD 锐龙 AI Max+ PRO 495 处理器 、较高带宽 AMD Radeon AI PRO R9700 独立专业显卡 。 Halo Edge",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 16 日消息，六联智能 (SIXUNITED) 今日介绍了其高性能混合 AI 工作站方案 Halo "
-    },
-    {
-     "h": "关键细节",
-     "t": "该系统采用异构设计，整合大内存 AMD 锐龙 AI Max+ PRO 495 处理器 、较高带宽 AMD Radeon "
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/119.htm",
-   "category": "大模型",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "IT之家 12 月 16 日消息，据 Axios 今日报道，美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其正在开发的产品存在安全隐患，仍持续推进相关技术研发，并要求法院暂时叫停新一代 AI 模型的训练和开发工作。 此次诉讼由两名共和党籍和两名民主党籍州检察长共同发起，分别是罗得岛州检察长彼得・内罗尼亚（P",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 16 日消息，据 Axios 今日报道，美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其"
-    },
-    {
-     "h": "关键细节",
-     "t": "此次诉讼由两名共和党籍和两名民主党籍州检察长共同发起，分别是罗得岛州检察长彼得・内罗尼亚（P"
-    }
-   ],
-   "metric": ""
-  },
-  {
    "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
    "source": "雷锋网",
    "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
@@ -859,32 +963,6 @@
    "kind": "case",
    "scene": "办公提效",
    "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-16",
-   "importance": 3,
-   "note": "开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。 然而，一年多过去了，当年支付定金的消费者至今仍未收到过这款机器人，官方也无任何最新进度公布。 围绕NEO的交付问题，海外",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。"
-    },
-    {
-     "h": "关键细节",
-     "t": "【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机"
-    },
-    {
-     "h": "意味着什么",
-     "t": "然而，一年多过去了，当年支付定金的消费者至今仍未收到过这款机器人，官方也无任何最新进度公布。"
-    }
-   ],
    "metric": ""
   },
   {
@@ -990,19 +1068,6 @@
    "scene": "办公提效",
    "flow": [],
    "metric": "24小时"
-  },
-  {
-   "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/516549.html",
-   "category": "大模型",
-   "pubDate": "2026-12-11",
-   "importance": 3,
-   "note": "攻坚整机推理、端云协同与内生安全三道关",
-   "kind": "case",
-   "scene": "办公提效",
-   "flow": [],
-   "metric": ""
   },
   {
    "title": "12月15日，产业力量齐聚深圳！2026物联网产业大会参会指南",
