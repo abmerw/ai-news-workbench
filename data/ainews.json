@@ -1,8 +1,134 @@
 {
- "batch": "2026-12-18 21:45",
+ "batch": "2026-12-19 02:46",
  "count": 60,
  "source": "github-actions",
  "items": [
+  {
+   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517972.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 4,
+   "note": "大Bench理论是对的",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/345.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-18",
+   "importance": 4,
+   "note": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任"
+    },
+    {
+     "h": "关键细节",
+     "t": "该模型定价与上下文配置如下： 输入：每百万 Tokens 1."
+    },
+    {
+     "h": "意味着什么",
+     "t": "5 美元 （IT之家注：现汇率约合 10."
+    }
+   ],
+   "metric": "2 倍"
+  },
+  {
+   "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/341.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-18",
+   "importance": 4,
+   "note": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2."
+    },
+    {
+     "h": "关键细节",
+     "t": "5，该模型的训练基于华为昇腾 NPU 实现。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/340.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 4,
+   "note": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。 该报告由 IE 大",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "8%"
+  },
+  {
+   "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/322.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 4,
+   "note": "IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。 TCL 披露，目前已上线超 1 万个 AI Agent， 实现全流程 AI 渗透率超 30% ，培养约 2000 名 AI 人才， 2026 年 Token 消耗量超过 14 万亿 。2023 年至 2025 年，T",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。"
+    },
+    {
+     "h": "关键细节",
+     "t": "TCL 披露，目前已上线超 1 万个 AI Agent， 实现全流程 AI 渗透率超 30% ，培养约 2000 名 A"
+    },
+    {
+     "h": "意味着什么",
+     "t": "2023 年至 2025 年，T"
+    }
+   ],
+   "metric": "14 万"
+  },
+  {
+   "title": "巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/311.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-18",
+   "importance": 4,
+   "note": "IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，引发行业关注。 据第一财经，火山引擎相关负责人回应称：视频生成和大模型行业是充分竞争的",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一"
+    },
+    {
+     "h": "关键细节",
+     "t": "据第一财经，火山引擎相关负责人回应称：视频生成和大模型行业是充分竞争的"
+    }
+   ],
+   "metric": ""
+  },
   {
    "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
    "source": "雷锋网",
@@ -502,6 +628,84 @@
    "metric": ""
   },
   {
+   "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517873.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 3,
+   "note": "",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "对话陈安妮：搞破产了都要做仿生Agent",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517876.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 3,
+   "note": "Livo要做仿生大脑。",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517864.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 3,
+   "note": "还是算力的问题",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/517852.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 3,
+   "note": "还能兼容92号汽油",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "31.98万"
+  },
+  {
+   "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/333.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-18",
+   "importance": 3,
+   "note": "IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SSD，并额外提供 4 ",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心"
+    },
+    {
+     "h": "关键细节",
+     "t": "据超微官方介绍，这款服务器最多支持 160 块 U."
+    },
+    {
+     "h": "意味着什么",
+     "t": "2 NVMe SSD，并额外提供 4"
+    }
+   ],
+   "metric": ""
+  },
+  {
    "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
    "source": "雷锋网",
    "url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
@@ -625,249 +829,6 @@
    "kind": "news",
    "scene": "",
    "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/309.htm",
-   "category": "大模型",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，新一代梅赛德斯 - 奔驰 S 级轿车正式上市，共推出新一代 S 400 L 鎏金版与新一代 S 450 L 4MATIC 星铂版两款车型，厂商建议零售价分别为 101.60 万元 和 120.50 万元 。 IT之家注意到，新车采用发光设计的星徽立标，与标配发光格栅搭配，新增晨雾灰色、",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，新一代梅赛德斯 - 奔驰 S 级轿车正式上市，共推出新一代 S 400 L 鎏金版与新"
-    },
-    {
-     "h": "关键细节",
-     "t": "60 万元 和 120."
-    },
-    {
-     "h": "意味着什么",
-     "t": "IT之家注意到，新车采用发光设计的星徽立标，与标配发光格栅搭配，新增晨雾灰色、"
-    }
-   ],
-   "metric": "101.60 万"
-  },
-  {
-   "title": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/301.htm",
-   "category": "研究论文",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没有依赖量子计算机。 这篇论文最受关注的并非公式本身，而是作者署名上方的一行标注：主要由",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 Open"
-    },
-    {
-     "h": "关键细节",
-     "t": "3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没有依赖量子计算机。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "这篇论文最受关注的并非公式本身，而是作者署名上方的一行标注：主要由"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "英伟达 GeForce NOW 将于 2027H1 率先支持 HDR10+ GAMING 特性",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/260.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，三星电子当地时间今日宣布与 NVIDIA（英伟达）展开合作： GeForce NOW 将于 2027 年上半年在云游戏类别中率先支持 HDR10+ GAMING 与 ADAPTIVE 特性 。 IT之家注： HDR10+ 是一项三星电子牵头并主导的 HDR 内容生态规范，主打开放和免版",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，三星电子当地时间今日宣布与 NVIDIA（英伟达）展开合作： GeForce NOW "
-    },
-    {
-     "h": "关键细节",
-     "t": "IT之家注： HDR10+ 是一项三星电子牵头并主导的 HDR 内容生态规范，主打开放和免版"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/253.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。 这款显卡 三维 267×111×38.15 (mm",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super "
-    },
-    {
-     "h": "关键细节",
-     "t": "其 GPU 核心频率为 2."
-    },
-    {
-     "h": "意味着什么",
-     "t": "68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，消息称交易额超 300 亿日元",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/190.htm",
-   "category": "融资并购",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，当地时间 12 月 18 日，铠侠宣布，为确保 SSD 产品稳定生产与供应，铠侠株式会社已签署协议，收购一家新设公司的全部股份。该公司将承接由东芝信息设备（菲律宾）公司（TIP）剥离出的 SSD 生产业务。 在完成必要程序后，铠侠计划于 2027 年 11 月完成股份收购，将该新设公司",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，当地时间 12 月 18 日，铠侠宣布，为确保 SSD 产品稳定生产与供应，铠侠株式会"
-    },
-    {
-     "h": "关键细节",
-     "t": "该公司将承接由东芝信息设备（菲律宾）公司（TIP）剥离出的 SSD 生产业务。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "在完成必要程序后，铠侠计划于 2027 年 11 月完成股份收购，将该新设公司"
-    }
-   ],
-   "metric": "300 亿"
-  },
-  {
-   "title": "地平线余凯：35% 用户遇到智驾宣传与实际不符，46% 用户把过度营销列为不信任智驾原因",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/180.htm",
-   "category": "研究论文",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，据新浪汽车报道，在今日（12 月 18 日）的地平线技术生态大会上，地平线创始人兼 CEO 余凯提出， 智驾行业过度营销算力现象，正在透支用户信任，呼吁算力回归真实 。 余凯表示，地平线与凯度一起，对智驾行业的用户信任问题做了量化研究，共同提出了衡量框架。研究过程中发现： 35% 的用",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，据新浪汽车报道，在今日（12 月 18 日）的地平线技术生态大会上，地平线创始人兼 C"
-    },
-    {
-     "h": "关键细节",
-     "t": "余凯表示，地平线与凯度一起，对智驾行业的用户信任问题做了量化研究，共同提出了衡量框架。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "研究过程中发现： 35% 的用"
-    }
-   ],
-   "metric": "35%"
-  },
-  {
-   "title": "可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/165.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，当地时间 12 月 17 日，Anthropic 宣布在 Claude 桌面版应用中推出“快速撰写”（Quick Write）功能的测试版。 用户可以在电脑上的几乎任何应用或网站中使用该功能， 通过语音输入代替打字 ，或者让 Claude 撰写 / 编辑内容。 在 Mac、Window",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，当地时间 12 月 17 日，Anthropic 宣布在 Claude 桌面版应用中推"
-    },
-    {
-     "h": "关键细节",
-     "t": "用户可以在电脑上的几乎任何应用或网站中使用该功能， 通过语音输入代替打字 ，或者让 Claude 撰写 / 编辑内容。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "在 Mac、Window"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "小红书年度关键词「手搓」背后，一场正在发生的社区演变",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8244679.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "AI降低了创造的门槛，也让社区进一步承载生活的可能。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "智能离开模型之后，2026 T-EDGE双城记释放8个信号",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8245442.html",
-   "category": "大模型",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "AI商业化进入持续验证阶段。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "AI巨头买空旧书：一道正在消失的护城河",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8245169.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "买书、切脊、扫描。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/043/993.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-18",
-   "importance": 3,
-   "note": "IT之家 12 月 18 日消息，AI 正给保护消费者信息的加密技术带来越来越大的威胁。据路透社今天（18 日）下午报道，两名知情人士透露，摩根大通 CEO 杰米 · 戴蒙近日告诉多家银行的 CEO，摩根大通正全力争取 在明年年中前做好应对量子计算的准备 。 12 月，美国国家安全局（NSA）和美国多家科技企业组成的联",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 18 日消息，AI 正给保护消费者信息的加密技术带来越来越大的威胁。"
-    },
-    {
-     "h": "关键细节",
-     "t": "据路透社今天（18 日）下午报道，两名知情人士透露，摩根大通 CEO 杰米 · 戴蒙近日告诉多家银行的 CEO，摩根大通"
-    },
-    {
-     "h": "意味着什么",
-     "t": "12 月，美国国家安全局（NSA）和美国多家科技企业组成的联"
-    }
-   ],
    "metric": ""
   },
   {
