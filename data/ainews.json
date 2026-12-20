@@ -1,8 +1,34 @@
 {
- "batch": "2026-12-21 01:11",
+ "batch": "2026-12-21 05:27",
  "count": 60,
  "source": "github-actions",
  "items": [
+  {
+   "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518027.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-20",
+   "importance": 4,
+   "note": "科学大模型正在突破人类感知极限",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518022.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-20",
+   "importance": 4,
+   "note": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "10万"
+  },
   {
    "title": "北京市首个人工智能安全产业园在朝阳开园",
    "source": "雷锋网",
@@ -337,6 +363,93 @@
      "t": "该猜想是克雷数学研究所设立的"
     }
    ],
+   "metric": ""
+  },
+  {
+   "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518200.html",
+   "category": "大模型",
+   "pubDate": "2026-12-20",
+   "importance": 3,
+   "note": "模型与硬件的协同边界，正在被重新定义",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518072.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-20",
+   "importance": 3,
+   "note": "俄罗斯方块专治顶级AI",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518024.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-20",
+   "importance": 3,
+   "note": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0."
+    },
+    {
+     "h": "关键细节",
+     "t": "0001%的前沿实验室内部人员"
+    }
+   ],
+   "metric": "10倍"
+  },
+  {
+   "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518025.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-20",
+   "importance": 3,
+   "note": "一方客厅养一方机器人，专治买完吃灰",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518015.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-20",
+   "importance": 3,
+   "note": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518018.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-20",
+   "importance": 3,
+   "note": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
    "metric": ""
   },
   {
@@ -706,176 +819,6 @@
     {
      "h": "关键细节",
      "t": "用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/712.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。 公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，G",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公"
-    },
-    {
-     "h": "关键细节",
-     "t": "公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，G"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "余凯： 各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相比其他地方，这里依旧温暖和煦。 年末相聚，我们谈的不只是地平线，而是我们共同的事业。希望在这两天里，我们能够碰撞思想、展望未来、增进情谊，享受互相交流的美好时光。 今天，我想给大家分享地平线对智能驾",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "余凯： 各位朋友，早上好！"
-    },
-    {
-     "h": "关键细节",
-     "t": "2026 年年末，我们天南地北的朋友相聚于此。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相比其他地方，这里依旧温暖和煦。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8246629.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "一心三用，边听边看边说",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "卖算力的地平线，开始反思算力崇拜了",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8246814.html",
-   "category": "政策监管",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/686.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。 在接受阿莫尔 · 拉詹（Amol Rajan）采访时，他还透露，自己",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示"
-    },
-    {
-     "h": "关键细节",
-     "t": "在接受阿莫尔 · 拉詹（Amol Rajan）采访时，他还透露，自己"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/675.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。 据招聘人员和求职者透露，在各行各业， 那些能够证明自己如何利用 Anthropic 的 Claude C",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场"
-    },
-    {
-     "h": "关键细节",
-     "t": "企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "据招聘人员和求职者透露，在各行各业， 那些能够证明自己如何利用 Anthropic 的 Claude C"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/673.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。 具体来看，Bixby 将通过一个名为 viv",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7."
-    },
-    {
-     "h": "关键细节",
-     "t": "22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bix"
-    },
-    {
-     "h": "意味着什么",
-     "t": "具体来看，Bixby 将通过一个名为 viv"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/044/671.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-20",
-   "importance": 3,
-   "note": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。 马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上"
-    },
-    {
-     "h": "关键细节",
-     "t": "马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Gr"
     }
    ],
    "metric": ""
