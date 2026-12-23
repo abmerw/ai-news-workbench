@@ -1,5 +1,5 @@
 {
- "batch": "2026-12-24 01:11",
+ "batch": "2026-12-24 06:49",
  "count": 60,
  "source": "github-actions",
  "items": [
@@ -635,6 +635,175 @@
    "metric": ""
   },
   {
+   "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518942.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+   "category": "大模型",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。 一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有的分工体系可能被打破",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。"
+    },
+    {
+     "h": "关键细节",
+     "t": "” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kling 4.5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。其中，图生视频表现尤为突出，在榜单上保持断层式领先，领先第二名达59分。",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kl"
+    },
+    {
+     "h": "关键细节",
+     "t": "5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "其中，图生视频表现尤为突出，在榜单上保持断层式领先，领先第二名达59分。"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。 作者丨 张岂萍 编辑丨 张 驰 人 类遥操作采集的机器人演示数据中，往往包含犹豫停顿、轨迹绕路和推进不均等次优片段。 当面临大规模、参差不齐的多任务演示时，视觉-语言-动作（VLA）模型在预训练阶段究竟应当如",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。"
+    },
+    {
+     "h": "关键细节",
+     "t": "作者丨 张岂萍 编辑丨 张 驰 人 类遥操作采集的机器人演示数据中，往往包含犹豫停顿、轨迹绕路和推进不均等次优片段。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "当面临大规模、参差不齐的多任务演示时，视觉-语言-动作（VLA）模型在预训练阶段究竟应当如"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "陈宇森，阿里AI最锋利的矛",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8249784.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "大厂加速整合AI办公业务，从“拆分”转向“合并”，推动AI to B竞争从单点到全栈整合。",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "OpenAI 推出Voyager 计划，GPT-Ada正改变具身智能的竞争规则",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8250679.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "GPT-Ada 掀桌子",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "跨境电商加码AI，新的增量在哪里？",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8250577.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "跨境电商，开始拼AI了",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "Anthropic又放大招：交出222份研究成果，证明了量子计算猜想",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8250628.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "仅用4页纸就证明了量子计算猜想！",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "你收到GPT的广告弹窗了么？",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8250484.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "付费用户也没躲过OpenAI的广告弹窗",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": ""
+  },
+  {
+   "title": "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8249038.html",
+   "category": "产品应用",
+   "pubDate": "2026-12-23",
+   "importance": 3,
+   "note": "100%的代码由AI编写，Anthropic的程序员反而更忙了",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "100%"
+  },
+  {
    "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
    "source": "量子位",
    "url": "https://www.qbitai.com/2026/12/519073.html",
@@ -700,97 +869,6 @@
    "metric": ""
   },
   {
-   "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026",
-   "source": "雷锋网",
-   "url": "https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
-   "category": "大模型",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。 当天下午，几位教授刚在主论坛上聊完如何当好企业的首席科学家，迈特芯科技创始人、南方科技大学深港微电子学院创院副院长余浩接过话题，讲起了自己创业做 AI 芯片的经历。 按余浩的测算，端侧大模型每秒生成 100 ",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。"
-    },
-    {
-     "h": "关键细节",
-     "t": "当天下午，几位教授刚在主论坛上聊完如何当好企业的首席科学家，迈特芯科技创始人、南方科技大学深港微电子学院创院副院长余浩接"
-    },
-    {
-     "h": "意味着什么",
-     "t": "按余浩的测算，端侧大模型每秒生成 100"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "连拿央国企大标背后，百度搭子没把Agent当工具卖",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8250658.html",
-   "category": "大模型",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "再先进的模型，如果不能转化成企业的经营效益，企业就仍然是智能时代的局外人。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/046/607.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营"
-    },
-    {
-     "h": "关键细节",
-     "t": "根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/046/583.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "IT之家 12 月 23 日消息，外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备， 预计将在 CES 2027 亮相 。 IT之家从原报道获悉，这款产品采用圆形外观，提供黑色和银色两种配色。设备带有一枚 1600 万像素方形摄像头，用户可通过语音指令拍摄横向",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 23 日消息，外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计"
-    },
-    {
-     "h": "关键细节",
-     "t": "IT之家从原报道获悉，这款产品采用圆形外观，提供黑色和银色两种配色。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "设备带有一枚 1600 万像素方形摄像头，用户可通过语音指令拍摄横向"
-    }
-   ],
-   "metric": "1600 万"
-  },
-  {
    "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/046/581.htm",
@@ -804,98 +882,6 @@
    "metric": "1 万"
   },
   {
-   "title": "Nothing 宣发视频暗示新品阵容，或包含智能手表、笔记本和折叠屏手机",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/046/568.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "IT之家 12 月 23 日消息，Nothing 官方昨天在 X 平台发文，宣传自家的首款 AI 设备 Ear (note)。 Nothing 在这段视频中展现了 Ear (note) 的对话转录能力，旁白中的男声谈到了 Nothing 推出智能手表的可能性， 甚至还提到了笔记本电脑、可折叠手机等 。 IT之家需要指出",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 23 日消息，Nothing 官方昨天在 X 平台发文，宣传自家的首款 AI 设备 Ear (not"
-    },
-    {
-     "h": "关键细节",
-     "t": "Nothing 在这段视频中展现了 Ear (note) 的对话转录能力，旁白中的男声谈到了 Nothing 推出智能手"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "AMD 探索开放式内存互连方案，联合 Panmnesia 推动 EPYC 处理器实现跨机架 CXL 内存共享",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/046/567.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "IT之家 12 月 23 日消息，韩国 AI 互连技术企业 Panmnesia 今日宣布与 AMD 达成合作，推进基于 CXL 的 AI 数据中心发展。 双方计划将 Panmnesia 的 PCIe 6.4-CXL 3.2 Fusion Switch 与 AMD EPYC 服务器处理器结合，推动 AI 数据中心跨机架内",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 23 日消息，韩国 AI 互连技术企业 Panmnesia 今日宣布与 AMD 达成合作，推进基于 "
-    },
-    {
-     "h": "关键细节",
-     "t": "双方计划将 Panmnesia 的 PCIe 6."
-    },
-    {
-     "h": "意味着什么",
-     "t": "2 Fusion Switch 与 AMD EPYC 服务器处理器结合，推动 AI 数据中心跨机架内"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/046/557.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "IT之家 12 月 23 日消息，技嘉宣布将推出搭载 AMD 下一代 Ryzen AI 处理器的 AORUS Master 游戏笔记本电脑，并计划于 2027 年 1 月 5 日通过线上活动正式展示这款新品。 据 VideoCardz 等科技媒体此前报道，AMD 下一代 Ryzen AI 500 系列预计采用 Zen ",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 23 日消息，技嘉宣布将推出搭载 AMD 下一代 Ryzen AI 处理器的 AORUS Maste"
-    },
-    {
-     "h": "关键细节",
-     "t": "据 VideoCardz 等科技媒体此前报道，AMD 下一代 Ryzen AI 500 系列预计采用 Zen"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "索尼新专利曝光：让手柄提前预判玩家操作，降低输入延迟",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/046/497.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "IT之家 12 月 23 日消息，据科技媒体 TechPower Up 今天报道，索尼近日提交《多传感器手柄按键系统》专利申请，旨在通过多种传感器和 AI，预测玩家的按键输入操作， 让玩家无需完全按下按键 ， 就能触发输入信号 。 IT之家从原报道获悉，这项专利的基本思路是利用磁传感器（TMR 或霍尔技术）监测玩家动作",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 23 日消息，据科技媒体 TechPower Up 今天报道，索尼近日提交《多传感器手柄按键系统》专"
-    },
-    {
-     "h": "关键细节",
-     "t": "IT之家从原报道获悉，这项专利的基本思路是利用磁传感器（TMR 或霍尔技术）监测玩家动作"
-    }
-   ],
-   "metric": ""
-  },
-  {
    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
    "source": "量子位",
    "url": "https://www.qbitai.com/2026/12/519046.html",
@@ -905,32 +891,6 @@
    "note": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
    "kind": "case",
    "scene": "办公提效",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/519021.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "李开复2027最新AI认知分享。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/518946.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-23",
-   "importance": 3,
-   "note": "虚拟细胞研发的新药正式进入人体试验阶段。",
-   "kind": "news",
-   "scene": "",
    "flow": [],
    "metric": ""
   },
