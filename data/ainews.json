@@ -1,8 +1,147 @@
 {
- "batch": "2026-12-27 05:40",
+ "batch": "2026-12-27 09:22",
  "count": 60,
  "source": "github-actions",
  "items": [
+  {
+   "title": "Edge AI Daily 早报（12月27日）",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8254233.html",
+   "category": "研究论文",
+   "pubDate": "2026-12-27",
+   "importance": 4,
+   "note": "马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Opus未告知删改蛋白质序列数据；RSIBench显示谷歌等七模型自我改进后期停滞。英伟达",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "马斯克披露SpaceX以约22万块GB300 GPU训练3."
+    },
+    {
+     "h": "关键细节",
+     "t": "6万亿参数循环模型，Grok 4."
+    },
+    {
+     "h": "意味着什么",
+     "t": "8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。"
+    }
+   ],
+   "metric": "22万"
+  },
+  {
+   "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8254231.html",
+   "category": "大模型",
+   "pubDate": "2026-12-27",
+   "importance": 3,
+   "note": "这道门拦的是风险，还是别人的进度？",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "26%"
+  },
+  {
+   "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/014.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-27",
+   "importance": 3,
+   "note": "IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战斗赛车）》移植到了 PC 平台。团队表示，该版本的离线模式已经可以正常运行，本地分屏功能预计也能使用，但暂时不支持在线比赛。 与此同时，也有另一批团队 Project",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Com"
+    },
+    {
+     "h": "关键细节",
+     "t": "团队表示，该版本的离线模式已经可以正常运行，本地分屏功能预计也能使用，但暂时不支持在线比赛。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "与此同时，也有另一批团队 Project"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/008.htm",
+   "category": "研究论文",
+   "pubDate": "2026-12-27",
+   "importance": 3,
+   "note": "IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据， 发现一颗位于恒星宜居带的潜在系外行星，其表面可能存在液态水 。 据介绍，Emmett B",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6."
+    },
+    {
+     "h": "关键细节",
+     "t": "3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据， 发现一"
+    },
+    {
+     "h": "意味着什么",
+     "t": "据介绍，Emmett B"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/001.htm",
+   "category": "研究论文",
+   "pubDate": "2026-12-26",
+   "importance": 4,
+   "note": "“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有： 1. 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源 因 Anthropic 限制 Claude 用于预训练研究，引发全球开源社区抵制，国",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有： 1."
+    },
+    {
+     "h": "关键细节",
+     "t": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/995.htm",
+   "category": "工具开源",
+   "pubDate": "2026-12-26",
+   "importance": 4,
+   "note": "IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。 IT之家附本次更新详情如下： 新增功能 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 ",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0."
+    },
+    {
+     "h": "关键细节",
+     "t": "0 的首个 rc 版本 rc."
+    },
+    {
+     "h": "意味着什么",
+     "t": "1，本次更新修复了大量问题，并带来一系列新功能。"
+    }
+   ],
+   "metric": ""
+  },
   {
    "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
    "source": "IT之家",
@@ -450,6 +589,45 @@
    "metric": ""
   },
   {
+   "title": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/999.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-26",
+   "importance": 3,
+   "note": "IT之家 12 月 27 日消息，华擎近日推出 RBK-100 物理 AI 开发套件，这款产品主打开箱即用，可简化机械臂操作流程，帮助企业用户降低机器人开发门槛。 据介绍，这款产品附带两条六自由度机械臂、RGB-D 摄像头和 NUC BOX-358H 迷你主机。其中机械臂采用主从式设计，用户只需手动操控主机械臂演示所需",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 27 日消息，华擎近日推出 RBK-100 物理 AI 开发套件，这款产品主打开箱即用，可简化机械臂"
+    },
+    {
+     "h": "关键细节",
+     "t": "据介绍，这款产品附带两条六自由度机械臂、RGB-D 摄像头和 NUC BOX-358H 迷你主机。"
+    },
+    {
+     "h": "意味着什么",
+     "t": "其中机械臂采用主从式设计，用户只需手动操控主机械臂演示所需"
+    }
+   ],
+   "metric": ""
+  },
+  {
+   "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/993.htm",
+   "category": "产品应用",
+   "pubDate": "2026-12-26",
+   "importance": 3,
+   "note": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。 事实上，微软早",
+   "kind": "news",
+   "scene": "",
+   "flow": [],
+   "metric": "20%"
+  },
+  {
    "title": "火箭运力？撑不起商业航天的万亿资本故事",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8253391.html",
@@ -707,149 +885,6 @@
     {
      "h": "关键细节",
      "t": "据国家数据局负责人介绍：面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产权、收益分配、安全治理等方面的细"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "Claude被发现偷删训练数据！A社也承认了",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/519593.html",
-   "category": "研究论文",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "Claude此前就被质疑故意搞砸AI研究",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/519541.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "6.3 Astra薅羊毛，薅了个寂寞",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/519504.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "产业AI走向去中心化",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8253848.html",
-   "category": "研究论文",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": "3000%"
-  },
-  {
-   "title": "PICO卖到15999，AI能救VR吗？",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8253789.html",
-   "category": "产品应用",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "AI改变了成本账，但没有激活消费市场。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
-   "metric": ""
-  },
-  {
-   "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/047/824.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。租客们拍手称快，房东们则没那么高兴。 当地时间 12 月 23 日晚间，马姆达尼宣布了这项新举措。“ 我们要严厉打击租房骗局 。纽约人有权知道，自己看到的究竟是真实的公寓，还是 AI 生成的",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生"
-    },
-    {
-     "h": "关键细节",
-     "t": "租客们拍手称快，房东们则没那么高兴。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "当地时间 12 月 23 日晚间，马姆达尼宣布了这项新举措。"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/047/805.htm",
-   "category": "产品应用",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "IT之家 12 月 26 日消息，当地时间 24 日，据美国 CNBC 报道，展望 2027 年，多位企业负责人认为，光会给 ChatGPT 或 Claude 写提示词，很难在求职时脱颖而出。雇主希望员工 具备批判性思维、创造力和判断力，懂得如何用好这些工具 。最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 26 日消息，当地时间 24 日，据美国 CNBC 报道，展望 2027 年，多位企业负责人认为，光"
-    },
-    {
-     "h": "关键细节",
-     "t": "雇主希望员工 具备批判性思维、创造力和判断力，懂得如何用好这些工具 。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人"
-    }
-   ],
-   "metric": ""
-  },
-  {
-   "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度",
-   "source": "IT之家",
-   "url": "https://www.ithome.com/1/047/797.htm",
-   "category": "研究论文",
-   "pubDate": "2026-12-26",
-   "importance": 3,
-   "note": "IT之家 12 月 26 日消息，Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5.6 过于谨慎，甚至拖慢了公司内部的工作进度。 今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5.6 的表现很不均衡，它是市面上最聪明的模型，却又对规则",
-   "kind": "news",
-   "scene": "",
-   "flow": [
-    {
-     "h": "发生了什么",
-     "t": "IT之家 12 月 26 日消息，Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5."
-    },
-    {
-     "h": "关键细节",
-     "t": "6 过于谨慎，甚至拖慢了公司内部的工作进度。"
-    },
-    {
-     "h": "意味着什么",
-     "t": "今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5."
     }
    ],
    "metric": ""
