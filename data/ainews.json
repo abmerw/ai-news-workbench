@@ -1,5 +1,5 @@
 {
- "batch": "2026-12-30 23:58",
+ "batch": "2026-12-31 05:58",
  "count": 60,
  "source": "github-actions",
  "items": [
@@ -491,6 +491,28 @@
    "metric": ""
   },
   {
+   "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/061.htm",
+   "category": "大模型",
+   "pubDate": "2026-12-30",
+   "importance": 3,
+   "note": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数据标注和模型训练的员工 。 Anthropic 发现后向 SpaceX 管理层提出交涉",
+   "kind": "news",
+   "scene": "",
+   "flow": [
+    {
+     "h": "发生了什么",
+     "t": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人"
+    },
+    {
+     "h": "关键细节",
+     "t": "Anthropic 发现后向 SpaceX 管理层提出交涉"
+    }
+   ],
+   "metric": ""
+  },
+  {
    "title": "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8258506.html",
@@ -845,19 +867,6 @@
      "t": "107 SP8 版本，设备型号能正常显示为"
     }
    ],
-   "metric": ""
-  },
-  {
-   "title": "近万篇论文中被筛出明确疑点125篇，涉及89所高校，AI开始反查教授了",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8257785.html",
-   "category": "研究论文",
-   "pubDate": "2026-12-30",
-   "importance": 3,
-   "note": "从Blacklight检查随机数序列，到耿同学利用数据文件中的细节提出质疑，再到杨柒将筛查方法迁移到人文社科，AI正在改变学术成果接受检验的方式。",
-   "kind": "news",
-   "scene": "",
-   "flow": [],
    "metric": ""
   },
   {
